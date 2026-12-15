@@ -2,7 +2,9 @@
 
 ## Quick start
 
-Run `python app.py /path/to/project`. It reads only direct package.json/requirements.txt and root LICENSE/COPYING/NOTICE files. It performs no network lookup or package installation. Unknown licenses remain unknown.
+Run `python app.py /path/to/project`. The report inventories direct entries in package.json and named entries in requirements.txt, along with root LICENSE, COPYING, and NOTICE excerpts. Options and nameless Python URLs and paths are reported by line number so they can be checked manually.
+
+When a version 2 or 3 package-lock.json provides a record for a direct npm package, the report adds its lockedVersion if present. A declared license is accompanied by licenseEvidence identifying the lockfile and record. Review those declarations against the distribution when needed. Missing or unreadable metadata leaves the license unknown. All analysis runs locally without installing packages.
 
 ## Supported workflow
 
@@ -12,7 +14,7 @@ Run `python app.py /path/to/project`. It reads only direct package.json/requirem
 
 ## Validation and troubleshooting
 
-Run the commands in the README. Invalid inputs produce explicit errors rather than silently changing the requested operation. Browser audio requires a user gesture; microphone apps require HTTPS or localhost and permission. For file tools, supply supported input formats and writable output directories.
+Run the commands in the README. Manifest parsing problems are listed under errors in the JSON report. An unreadable project directory exits with status 2.
 
 ## Limitations
 

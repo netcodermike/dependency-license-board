@@ -7,6 +7,7 @@ Inventory package manifests and local license files into an evidence-based depen
 ## What it does
 
 - Direct npm/Python requirement inventory
+- Declared license evidence and resolved versions for direct npm packages in lockfiles
 - Local license/notice evidence excerpts
 - Unknown-license and unsupported-directive reporting
 
@@ -21,7 +22,7 @@ python app.py --self-test
 python app.py examples
 ```
 
-Run `--help` where supported, or follow the examples in [docs/usage.md](docs/usage.md). Input files are never overwritten unless explicitly documented.
+Run `--help` where supported, or follow the examples in [docs/usage.md](docs/usage.md). The inventory reads local files and leaves them intact.
 
 ## Usage and examples
 
